@@ -36,7 +36,7 @@ module fetch_tb;
         #40;
 
         ex_mem_pc_src = 1; // PCSrc high
-        ex_mem_npc = 32'd16; // branch address
+        ex_mem_npc = 32'd4; // branch address
         #10;
 
         ex_mem_pc_src = 0; // PCSrc Low
