@@ -4,8 +4,8 @@ input wire rst,
 input wire [31:0] pc_in,
 output reg [31:0] pc_out
 );
-always @(posedge clk or negedge rst) begin
-    if (!rst)
+always @(posedge clk) begin
+    if (rst)
         pc_out <= 32'd0; //clear on async reset
     else
         pc_out <= pc_in; // pass pc value through to output

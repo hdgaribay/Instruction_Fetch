@@ -26,12 +26,12 @@ module fetch_tb;
         $dumpfile("fetch_tb.vcd");
         $dumpvars(0, fetch_tb);
 
-        rst = 0; // assert reset
+        rst = 1; // assert reset
         ex_mem_pc_src = 0;
         ex_mem_npc = 32'd0;
 
         #12;
-        rst = 1; // reset off 
+        rst = 0; // reset off 
 
         #40;
 
